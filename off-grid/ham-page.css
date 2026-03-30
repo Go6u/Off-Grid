@@ -1,0 +1,123 @@
+  * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+  }
+
+  body {
+      background-color: #000;
+      color: white;
+      font-family: 'Anton', sans-serif;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      justify-content: space-between;
+  }
+
+  .container {
+      width: 100%;
+      float: left;
+      padding-left: 8rem;
+      padding-right: 8rem;
+  }
+
+  .logo-header {
+      margin-top: 50px;
+      float: left;
+      width: 250px;
+      height: 40px;
+      background-image: url(images/logo.png);
+      background-position: cover;
+      background-repeat: no-repeat;
+  }
+
+  .close-button {
+      background-image: url(images/close-btn.png);
+      background-position: cover;
+      background-repeat: no-repeat;
+      background-size: 62px;
+      float: right;
+      width: 65px;
+      height: 65px;
+      margin-top: 40px;
+      margin-right: 20px;
+      cursor: pointer;
+      transition: background-image 0.3s ease;
+  }
+
+  .close-button:hover {
+      background-image: url(images/Frame\ 50.png);
+
+  }
+
+  nav {
+      margin-top: 8rem;
+  }
+
+  nav a {
+      display: block;
+      font-size: 4.4rem;
+      margin-bottom: 0.5rem;
+      text-decoration: none;
+      font-style: italic;
+      color: transparent;
+      -webkit-text-stroke: 1.5px white;
+      transition: all 0.3s ease;
+  }
+
+  nav a:hover {
+      color: #CEFA05;
+  }
+
+  .divider {
+      border: none;
+      border-top: 1px solid #333;
+      margin: 1rem 0;
+  }
+
+  .divider:last-child {
+      margin: 0rem;
+      margin-top: 50px;
+  }
+
+  footer {
+      padding-top: 45px;
+      padding-right: 8rem;
+      float: left;
+      width: 122%;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      height: 70px;
+      font-family: Arial, Helvetica, sans-serif;
+  }
+
+  .left-footer {
+      color: #CEFA05;
+      float: left;
+      font-size: 20px;
+      margin-top: 10px;
+      margin-right: 262px;
+  }
+
+  .right-footer {
+      float: right;
+      margin-top: 10px;
+      font-size: 20px;
+      color: white;
+      text-decoration: none;
+      margin-right: 144px;
+  }
+
+  .right-footer a {
+      color: white;
+      text-decoration: none;
+  }
+
+  .socials a {
+      margin: 0 0.5rem;
+      color: white;
+      text-decoration: none;
+      float: left;
+      font-size: 20px;
+      margin-top: 12px;
+  }
